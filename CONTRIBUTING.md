@@ -73,14 +73,16 @@ nuget.org or GitHub from a developer machine.
 
 - `scripts/publish.fsx` is the interactive release script: it runs a preflight build and test, asks for the next
   version, updates `Directory.Build.props` and moves `Unreleased` in [CHANGELOG.md](CHANGELOG.md) into a release, then
-  commits and tags, and optionally pushes. Pushing the `v*` tag is what publishes. Run it from the repo root:
+  commits and tags, and optionally pushes. Pushing the `v*` tag is what publishes. Run it through the wrapper in
+  the repo root:
 
   ```bash
-  ./scripts/publish.fsx --fsproj Directory.Build.props --solution Foncig.slnx --dry-run   # rehearse
-  ./scripts/publish.fsx --fsproj Directory.Build.props --solution Foncig.slnx
+  ./publish.sh --dry-run   # rehearse
+  ./publish.sh
   ```
 
-  The script header lists the other arguments (`--allow-dirty`, `--require-clean`).
+  The wrapper passes `--fsproj Directory.Build.props --solution Foncig.slnx --allow-dirty`; the script header lists the
+  other arguments.
 - One-time setup: a Trusted Publishing policy on nuget.org for this repo and `publish-nuget.yml`, and a `NUGET_USER`
   repository secret holding the nuget.org username (not the email).
 - `scripts/pack.sh <version> [output-dir]` packs every package at one version. Its `PACKAGES` list is the list of
