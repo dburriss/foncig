@@ -2,10 +2,10 @@
 <Project>
   <PropertyGroup>
     <!-- The package version. scripts/publish.fsx rewrites Version and PackageReleaseNotes here. -->
-    <Version>0.1.1</Version>
+    <Version>0.1.2</Version>
     <!-- The Fnode packages this library builds on (Fnode.Core / Fnode.Json / Fnode.Yaml move in lockstep). -->
     <FnodeVersion>0.2.0</FnodeVersion>
-    <PackageReleaseNotes>`Foncig.Core` is compiled with `--reflectionfree`, so its records and unions no longer get F#'s reflective `%A`</PackageReleaseNotes>
+    <PackageReleaseNotes>`Foncig.Defaults` is compiled with `--reflectionfree`, so `DefaultsOptions` no longer gets F#'s reflective `%A`</PackageReleaseNotes>
     <Authors>Devon Burriss</Authors>
     <Copyright>Copyright © 2026 Devon Burriss</Copyright>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
