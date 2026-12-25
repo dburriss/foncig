@@ -7,13 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- `Foncig.Defaults` is compiled with `--reflectionfree`, so `DefaultsOptions` no longer gets F#'s reflective `%A`
+  `ToString`. `%A` on it now prints only the type name.
+
 ## [0.1.1] - 2026-12-25
 
 ### Changed
 
-- `Foncig.Core` and `Foncig.Defaults` are compiled with `--reflectionfree`, so their records and unions no longer get
-  F#'s reflective `%A` `ToString` and trimmed or AOT images do not pull in FSharp.Core's reflective printf. `%A` on
-  their types now prints only the type name.
+- `Foncig.Core` is compiled with `--reflectionfree`, so its records and unions no longer get F#'s reflective `%A`
+  `ToString` and trimmed or AOT images do not pull in FSharp.Core's reflective printf. `%A` on Core types now prints
+  only the type name.
 
 ## [0.1.0] - 2026-11-17
 
