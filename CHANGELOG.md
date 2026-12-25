@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-25
+
 ### Changed
 
 - `Foncig.Core` is compiled with `--reflectionfree`, so its records and unions no longer get F#'s reflective `%A`
