@@ -5,6 +5,8 @@
     <PackageTags>fsharp fable configuration defaults fnode</PackageTags>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <TargetFrameworks>netstandard2.0;net10.0</TargetFrameworks>
+    <!-- Drop the reflective %A ToString on DefaultsOptions so trimmed/AOT images do not pull in FSharp.Core printf reflection. -->
+    <OtherFlags>$(OtherFlags) --reflectionfree</OtherFlags>
     <Description>One-call conventional layers for Foncig: appsettings.json/yaml, environment-specific file, user file, environment variables and command-line arguments. Runs on .NET, Fable JavaScript and Fable Python.</Description>
   </PropertyGroup>
   <ItemGroup>
